@@ -33,7 +33,7 @@
     "Patatas rojas · Malla · 2000g · 3.8 €"
   ],
   "brocoli": [
-    "Brócoli · Pieza · 460g · 0.92 €"
+    "Brócoli · Pieza · 460g · 1.24 €"
   ],
   "espinacas": [
     "Espinacas cortadas y lavadas · Paquete · 300g · 1.3 €",
@@ -255,9 +255,9 @@
     "Pan rallado de arroz Hacendado · Paquete · 350g · 2 €"
   ],
   "aceite": [
-    "Aceite de oliva 0,4º Hacendado · Garrafa · 5000ml · 16.75 €",
-    "Aceite de oliva virgen Hacendado · Garrafa · 3000ml · 10.75 €",
-    "Aceite de oliva 0,4º Hacendado · Botella · 1000ml · 3.6 €"
+    "Aceite de oliva 0,4º Hacendado · Garrafa · 5000ml · 16.25 €",
+    "Aceite de oliva virgen Hacendado · Garrafa · 3000ml · 10.45 €",
+    "Aceite de oliva 0,4º Hacendado · Botella · 1000ml · 3.5 €"
   ],
   "sal": [
     "Sal fina Hacendado · Paquete · 1000g · 0.45 €",
@@ -371,8 +371,9 @@
     "Canela molida Hacendado · Bote · 52g · 1 €"
   ],
   "judias-verdes": [
-    "Judía verde plana · Paquete · 350g · 2 €",
-    "Judía verde redonda · Bandeja · 500g · 3.2 €"
+    "Judía verde plana · Bandeja · 750g · 3.2 €",
+    "Judía verde plana · Paquete · 350g · 1.7 €",
+    "Judía verde redonda · Bandeja · 500g · 2.85 €"
   ],
   "coliflor": [
     "Coliflor · Pieza · 1350g · 2.77 €"
