@@ -10,13 +10,13 @@
     "Tomates cherry en rama Dulcita · Bandeja · 200g · 2.5 €"
   ],
   "pimiento-verde": [
-    "Pimiento verde freír · Pieza · 120g · 0.3 €"
+    "Pimiento verde freír · Pieza · 110g · 0.28 €"
   ],
   "pimiento-rojo": [
-    "Pimiento rojo · Pieza · 340g · 0.99 €"
+    "Pimiento rojo · Pieza · 330g · 0.96 €"
   ],
   "pepino": [
-    "Pepino · Pieza · 180g · 0.33 €",
+    "Pepino · Pieza · 190g · 0.35 €",
     "Pepino holandés · Pieza · 425g · 1.13 €"
   ],
   "cebolla": [
@@ -33,15 +33,15 @@
     "Patatas rojas · Malla · 2000g · 3.8 €"
   ],
   "brocoli": [
-    "Brócoli · Pieza · 460g · 1.24 €"
+    "Brócoli · Pieza · 450g · 1.22 €"
   ],
   "espinacas": [
     "Espinacas cortadas y lavadas · Paquete · 300g · 1.3 €",
     "Espinacas baby lavadas · Paquete · 100g · 1.15 €"
   ],
   "calabacin": [
-    "Calabacín verde · Pieza · 360g · 0.68 €",
-    "Calabacín blanco · Pieza · 330g · 0.73 €"
+    "Calabacín verde · Pieza · 370g · 0.7 €",
+    "Calabacín blanco · Pieza · 340g · 0.75 €"
   ],
   "berenjena": [
     "Berenjena · Pieza · 390g · 0.59 €"
@@ -57,7 +57,7 @@
   ],
   "limon": [
     "Limones · Malla · 1000g · 1.9 €",
-    "Limón · Pieza · 200g · 0.5 €"
+    "Limón · Pieza · 210g · 0.53 €"
   ],
   "perejil": [
     "Perejil troceado lavado · Paquete · 40g · 0.95 €",
@@ -208,11 +208,11 @@
     "Porciones de chocolate con leche classic Hacendado extrafino · Paquete · 0.2 kg · 2.25 € · Azúcar, caramelos y chocolate › Chocolate › Chocolate con leche",
     "Chocolate con leche Fussion Hacendado relleno cremoso y conos sabor bacón y queso · Tableta · 0.135 kg · 1.75 € · Azúcar, caramelos y chocolate › Chocolate › Chocolate con leche",
     "Chocolate con leche extrafino Nestlé · Tableta · 0.125 kg · 1.5 € · Azúcar, caramelos y chocolate › Chocolate › Chocolate con leche",
-    "Chocolate con leche Milka · Tableta · 0.15 kg · 1.95 € · Azúcar, caramelos y chocolate › Chocolate › Chocolate con leche",
     "Chocolate extrafino con leche Hacendado almendras enteras · Tableta · 0.2 kg · 2 € · Azúcar, caramelos y chocolate › Chocolate › Chocolate con leche",
     "Chocolate con leche Valor almendras enteras · Tableta · 0.25 kg · 4.95 € · Azúcar, caramelos y chocolate › Chocolate › Chocolate con leche",
     "Chocolate con leche Hacendado avellanas troceadas · Tableta · 0.15 kg · 1.65 € · Azúcar, caramelos y chocolate › Chocolate › Chocolate con leche",
-    "Chocolate extrafino con leche Hacendado 0% azúcares añadidos · Tableta · 0.1 kg · 1.35 € · Azúcar, caramelos y chocolate › Chocolate › Chocolate con leche"
+    "Chocolate extrafino con leche Hacendado 0% azúcares añadidos · Tableta · 0.1 kg · 1.35 € · Azúcar, caramelos y chocolate › Chocolate › Chocolate con leche",
+    "Chocolate con leche Milka galleta · Tableta · 0.3 kg · 3.95 € · Azúcar, caramelos y chocolate › Chocolate › Chocolate con leche"
   ],
   "pesto": [
     "Salsa Pesto con albahaca Hacendado · Tarro · 190g · 1.95 €"
@@ -381,7 +381,7 @@
     "Repollo liso partido · 1/2 Pieza · 900g · 1.94 €"
   ],
   "boniato": [
-    "Batata · Pieza · 320g · 0.82 €",
+    "Batata · Pieza · 310g · 0.79 €",
     "Batatas para microondas · Paquete · 400g · 2.5 €"
   ],
   "albahaca": [
