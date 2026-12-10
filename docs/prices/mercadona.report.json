@@ -1,7 +1,7 @@
 {
   "tomate": [
-    "Tomate pera · Pieza · 140g · 0.28 €",
-    "Tomate canario · Pieza · 200g · 0.44 €",
+    "Tomate pera · Pieza · 150g · 0.3 €",
+    "Tomate canario · Pieza · 190g · 0.42 €",
     "Tomate ensalada · Pieza · 220g · 0.59 €"
   ],
   "tomate-cherry": [
@@ -10,10 +10,10 @@
     "Tomates cherry en rama Dulcita · Bandeja · 200g · 2.5 €"
   ],
   "pimiento-verde": [
-    "Pimiento verde freír · Pieza · 110g · 0.28 €"
+    "Pimiento verde freír · Pieza · 100g · 0.25 €"
   ],
   "pimiento-rojo": [
-    "Pimiento rojo · Pieza · 320g · 0.93 €"
+    "Pimiento rojo · Pieza · 290g · 0.84 €"
   ],
   "pepino": [
     "Pepino · Pieza · 190g · 0.35 €",
@@ -41,7 +41,7 @@
   ],
   "calabacin": [
     "Calabacín verde · Pieza · 360g · 0.68 €",
-    "Calabacín blanco · Pieza · 340g · 0.75 €"
+    "Calabacín blanco · Pieza · 350g · 0.77 €"
   ],
   "berenjena": [
     "Berenjena · Pieza · 390g · 0.59 €"
@@ -57,7 +57,7 @@
   ],
   "limon": [
     "Limones · Malla · 1000g · 1.9 €",
-    "Limón · Pieza · 210g · 0.53 €"
+    "Limón · Pieza · 200g · 0.5 €"
   ],
   "perejil": [
     "Perejil troceado lavado · Paquete · 40g · 0.95 €",
@@ -70,7 +70,7 @@
   ],
   "aguacate": [
     "Aguacates ·  · 730g · 3.87 €",
-    "Aguacate · Pieza · 210g · 1.18 €"
+    "Aguacate · Pieza · 220g · 1.23 €"
   ],
   "calabaza": [
     "Media calabaza cacahuete · 1/2 Pieza · 680g · 2.04 €",
@@ -80,8 +80,8 @@
     "Puerros ·  · 450g · 2.16 €"
   ],
   "platano": [
-    "Banana · Pieza · 170g · 0.26 €",
-    "Plátano de Canarias IGP · Pieza · 150g · 0.44 €"
+    "Banana · Pieza · 170g · 0.19 €",
+    "Plátano de Canarias IGP · Pieza · 160g · 0.47 €"
   ],
   "tofu": [
     "Tofu firme Hacendado · Paquete · 400g · 1.75 €"
@@ -315,7 +315,7 @@
   "manzana": [
     "Manzanas Golden ·  · 1550g · 2.79 €",
     "Manzanas rojas dulces ·  · 1610g · 2.9 €",
-    "Manzana Golden · Pieza · 200g · 0.4 €"
+    "Manzana Golden · Pieza · 210g · 0.42 €"
   ],
   "leche": [
     "Leche semidesnatada Hacendado · Brik · 1000ml · 0.83 €",
@@ -375,13 +375,13 @@
     "Judía verde redonda · Bandeja · 500g · 2.85 €"
   ],
   "coliflor": [
-    "Coliflor · Pieza · 1220g · 2.5 €"
+    "Coliflor · Pieza · 1260g · 2.58 €"
   ],
   "repollo": [
     "Repollo liso partido · 1/2 Pieza · 900g · 1.94 €"
   ],
   "boniato": [
-    "Batata · Pieza · 300g · 0.77 €",
+    "Batata · Pieza · 320g · 0.82 €",
     "Batatas para microondas · Paquete · 400g · 2.5 €"
   ],
   "albahaca": [
