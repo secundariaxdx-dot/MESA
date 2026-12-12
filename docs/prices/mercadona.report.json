@@ -1,6 +1,6 @@
 {
   "tomate": [
-    "Tomate pera · Pieza · 150g · 0.3 €",
+    "Tomate pera · Pieza · 140g · 0.28 €",
     "Tomate canario · Pieza · 190g · 0.42 €",
     "Tomate ensalada · Pieza · 230g · 0.62 €"
   ],
@@ -13,7 +13,7 @@
     "Pimiento verde freír · Pieza · 90g · 0.23 €"
   ],
   "pimiento-rojo": [
-    "Pimiento rojo · Pieza · 250g · 0.73 €"
+    "Pimiento rojo · Pieza · 230g · 0.67 €"
   ],
   "pepino": [
     "Pepino · Pieza · 190g · 0.35 €",
@@ -33,18 +33,18 @@
     "Patatas rojas · Malla · 2000g · 3.8 €"
   ],
   "brocoli": [
-    "Brócoli · Pieza · 440g · 1.19 €"
+    "Brócoli · Pieza · 450g · 1.22 €"
   ],
   "espinacas": [
     "Espinacas cortadas y lavadas · Paquete · 300g · 1.3 €",
     "Espinacas baby lavadas · Paquete · 100g · 1.15 €"
   ],
   "calabacin": [
-    "Calabacín verde · Pieza · 360g · 0.68 €",
-    "Calabacín blanco · Pieza · 350g · 0.77 €"
+    "Calabacín verde · Pieza · 350g · 0.67 €",
+    "Calabacín blanco · Pieza · 340g · 0.75 €"
   ],
   "berenjena": [
-    "Berenjena · Pieza · 380g · 0.57 €"
+    "Berenjena · Pieza · 390g · 0.59 €"
   ],
   "zanahoria": [
     "Zanahorias · Paquete · 1000g · 1.2 €",
@@ -80,8 +80,7 @@
     "Puerros ·  · 450g · 2.16 €"
   ],
   "platano": [
-    "Banana · Pieza · 170g · 0.19 €",
-    "Plátano de Canarias IGP · Pieza · 160g · 0.47 €"
+    "Banana · Pieza · 160g · 0.18 €"
   ],
   "tofu": [
     "Tofu firme Hacendado · Paquete · 400g · 1.75 €"
@@ -375,13 +374,13 @@
     "Judía verde redonda · Bandeja · 500g · 2.85 €"
   ],
   "coliflor": [
-    "Coliflor · Pieza · 1320g · 2.71 €"
+    "Coliflor · Pieza · 1360g · 2.79 €"
   ],
   "repollo": [
     "Repollo liso partido · 1/2 Pieza · 900g · 1.94 €"
   ],
   "boniato": [
-    "Batata · Pieza · 330g · 0.84 €",
+    "Batata · Pieza · 320g · 0.82 €",
     "Batatas para microondas · Paquete · 400g · 2.5 €"
   ],
   "albahaca": [
