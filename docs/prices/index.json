@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-14T21:00:42.102Z",
+  "updatedAt": "2026-12-16T00:27:58.977Z",
   "catalogs": [
     {
       "supermarketId": "mercadona",
-      "referenceDate": "2026-12-14",
-      "fetchedAt": "2026-12-14T21:02:06.687Z",
+      "referenceDate": "2026-12-16",
+      "fetchedAt": "2026-12-16T00:29:30.807Z",
       "source": "Web de Mercadona (tienda.mercadona.es, zona mad1)",
       "coverage": {
         "matched": 119,
