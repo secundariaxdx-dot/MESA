@@ -20,12 +20,12 @@
     "Pepino holandés · Pieza · 425g · 1.13 €"
   ],
   "cebolla": [
-    "Cebollas · Malla · 2000g · 3 €",
-    "Cebollas · Malla · 1000g · 1.5 €",
+    "Cebollas · Malla · 2000g · 2.8 €",
+    "Cebollas · Malla · 1000g · 1.4 €",
     "Cebollas rojas · Malla · 500g · 1.4 €"
   ],
   "ajo": [
-    "Ajos morados · Malla · 250g · 1.85 €"
+    "Ajos morados · Malla · 250g · 1.7 €"
   ],
   "patata": [
     "Patatas · Malla · 5000g · 4.3 €",
@@ -33,17 +33,18 @@
     "Patatas rojas · Malla · 2000g · 3.8 €"
   ],
   "brocoli": [
-    "Brócoli · Pieza · 470g · 1.27 €"
+    "Brócoli · Pieza · 480g · 1.3 €"
   ],
   "espinacas": [
     "Espinacas cortadas y lavadas · Paquete · 300g · 1.3 €",
     "Espinacas baby lavadas · Paquete · 100g · 1.15 €"
   ],
   "calabacin": [
-    "Calabacín verde · Pieza · 350g · 0.67 €"
+    "Calabacín verde · Pieza · 360g · 0.68 €",
+    "Calabacín blanco · Pieza · 350g · 0.77 €"
   ],
   "berenjena": [
-    "Berenjena · Pieza · 370g · 0.81 €"
+    "Berenjena · Pieza · 380g · 0.84 €"
   ],
   "zanahoria": [
     "Zanahorias · Paquete · 1000g · 1.2 €",
@@ -69,7 +70,7 @@
   ],
   "aguacate": [
     "Aguacates ·  · 730g · 3.87 €",
-    "Aguacate · Pieza · 250g · 1.4 €"
+    "Aguacate · Pieza · 260g · 1.46 €"
   ],
   "calabaza": [
     "Media calabaza cacahuete · 1/2 Pieza · 680g · 2.04 €",
@@ -132,7 +133,7 @@
     "Lomos de salmón sin piel Hacendado congelado · Paquete · 250g · 5.95 €"
   ],
   "sepia": [
-    "Sepia Faraónica · Bandeja · 510g · 8.64 €",
+    "Sepia Faraónica · Bandeja · 510g · 8.13 €",
     "Sepia troceada Faraónica · Bandeja · 300g · 5.5 €"
   ],
   "bacalao": [
@@ -328,7 +329,7 @@
     "Bebida de avena Alitey · Pack-3 · 750ml · 1.5 €"
   ],
   "mantequilla": [
-    "Mantequilla con sal Hacendado · Pastilla · 250g · 2.05 €"
+    "Mantequilla con sal Hacendado · Pastilla · 250g · 1.95 €"
   ],
   "queso-fresco": [
     "Queso fresco Burgos natural Hacendado · Pack-2 · 500g · 2.05 €",
@@ -375,7 +376,7 @@
     "Judía verde redonda · Bandeja · 500g · 2.85 €"
   ],
   "coliflor": [
-    "Coliflor · Pieza · 1430g · 2.93 €"
+    "Coliflor · Pieza · 1380g · 2.83 €"
   ],
   "repollo": [
     "Repollo liso partido · 1/2 Pieza · 900g · 1.94 €"
@@ -398,14 +399,15 @@
   "naranja": [
     "Naranjas · Malla · 5000g · 4.75 €",
     "Naranjas · Malla · 3000g · 4.35 €",
-    "Naranja de mesa · Pieza · 310g · 0.6 €"
+    "Naranja de mesa · Pieza · 320g · 0.62 €"
   ],
   "pavo": [
     "Filetes pechuga de pavo · Bandeja · 580g · 5.07 €",
     "Filetes pechuga de pavo marinados extra tiernos · Bandeja · 600g · 5.4 €"
   ],
   "lomo-cerdo": [
-    "Lomo de cerdo trozo · Pieza · 1100g · 4.95 €"
+    "Lomo de cerdo trozo · Pieza · 1100g · 4.95 €",
+    "Lomo de cerdo trozo · Pieza · 1750g · 7.88 €"
   ],
   "costillas": [
     "Costilla de cerdo churrasco · Pieza · 900g · 4.77 €",
