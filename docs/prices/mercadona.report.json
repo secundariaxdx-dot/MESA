@@ -2,7 +2,7 @@
   "tomate": [
     "Tomate pera · Pieza · 130g · 0.26 €",
     "Tomate canario · Pieza · 180g · 0.4 €",
-    "Tomate ensalada · Pieza · 250g · 0.68 €"
+    "Tomate ensalada · Pieza · 260g · 0.7 €"
   ],
   "tomate-cherry": [
     "Tomates cherry · Bandeja · 500g · 2.2 €",
@@ -10,10 +10,10 @@
     "Tomates cherry en rama Dulcita · Bandeja · 200g · 2.5 €"
   ],
   "pimiento-verde": [
-    "Pimiento verde freír · Pieza · 100g · 0.25 €"
+    "Pimiento verde freír · Pieza · 110g · 0.28 €"
   ],
   "pimiento-rojo": [
-    "Pimiento rojo · Pieza · 230g · 0.67 €"
+    "Pimiento rojo · Pieza · 250g · 0.73 €"
   ],
   "pepino": [
     "Pepino · Pieza · 190g · 0.35 €",
@@ -33,18 +33,17 @@
     "Patatas rojas · Malla · 2000g · 3.8 €"
   ],
   "brocoli": [
-    "Brócoli · Pieza · 480g · 1.3 €"
+    "Brócoli · Pieza · 460g · 1.24 €"
   ],
   "espinacas": [
     "Espinacas cortadas y lavadas · Paquete · 300g · 1.3 €",
     "Espinacas baby lavadas · Paquete · 100g · 1.15 €"
   ],
   "calabacin": [
-    "Calabacín verde · Pieza · 360g · 0.68 €",
-    "Calabacín blanco · Pieza · 350g · 0.77 €"
+    "Calabacín verde · Pieza · 350g · 0.67 €"
   ],
   "berenjena": [
-    "Berenjena · Pieza · 380g · 0.84 €"
+    "Berenjena · Pieza · 370g · 0.81 €"
   ],
   "zanahoria": [
     "Zanahorias · Paquete · 1000g · 1.2 €",
@@ -358,7 +357,7 @@
     "Miel de flores Hacendado · Bote · 500g · 3.2 €"
   ],
   "cacao": [
-    "Cacao en polvo a la taza Hacendado · Paquete · 400g · 1.85 €",
+    "Cacao en polvo a la taza Hacendado · Paquete · 400g · 1.65 €",
     "Cacao soluble instantáneo Hacendado · Caja · 800g · 3.75 €",
     "Cacao soluble Hacendado · Bote · 1000g · 4.9 €"
   ],
@@ -376,13 +375,13 @@
     "Judía verde redonda · Bandeja · 500g · 2.85 €"
   ],
   "coliflor": [
-    "Coliflor · Pieza · 1380g · 2.83 €"
+    "Coliflor · Pieza · 1300g · 2.67 €"
   ],
   "repollo": [
     "Repollo liso partido · 1/2 Pieza · 900g · 1.94 €"
   ],
   "boniato": [
-    "Batata · Pieza · 320g · 0.82 €",
+    "Batata · Pieza · 350g · 0.89 €",
     "Batatas para microondas · Paquete · 400g · 2.5 €"
   ],
   "albahaca": [
@@ -391,10 +390,8 @@
   "jengibre": [
     "Jengibre ·  · 200g · 1.65 €"
   ],
-  "fresas": [],
-  "fresas (sin coincidencia)": [
-    "Fresas enteras Hacendado ultracongeladas · Paquete · 0.3 kg · 1.9 € · Congelados › Fruta y verdura › Fruta",
-    "Bífidus natural azucarado probióticos Hacendado con cereales y fresas deshidratadas · Tarrina · 0.17 kg · 1.25 € · Postres y yogures › Bífidus › Bífidus naturales"
+  "fresas": [
+    "Fresón · Bandeja · 440g · 5.28 €"
   ],
   "naranja": [
     "Naranjas · Malla · 5000g · 4.75 €",
