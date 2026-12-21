@@ -1,15 +1,16 @@
 {
-  "updatedAt": "2026-12-20T10:12:35.521Z",
+  "updatedAt": "2026-12-21T11:55:13.330Z",
   "catalogs": [
     {
       "supermarketId": "mercadona",
-      "referenceDate": "2026-12-20",
-      "fetchedAt": "2026-12-20T10:14:18.435Z",
+      "referenceDate": "2026-12-21",
+      "fetchedAt": "2026-12-21T11:56:41.380Z",
       "source": "Web de Mercadona (tienda.mercadona.es, zona mad1)",
       "coverage": {
-        "matched": 120,
+        "matched": 119,
         "total": 123,
         "missing": [
+          "gambas",
           "leche-coco",
           "salchichas",
           "levadura"

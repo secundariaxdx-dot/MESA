@@ -80,7 +80,7 @@
     "Puerros ·  · 450g · 2.16 €"
   ],
   "platano": [
-    "Banana · Pieza · 170g · 0.19 €",
+    "Banana · Pieza · 170g · 0.26 €",
     "Plátano de Canarias IGP · Pieza · 160g · 0.44 €"
   ],
   "tofu": [
@@ -144,8 +144,16 @@
     "Rodajas de merluza del Cabo descongelada · Bandeja · 260g · 4.67 €",
     "Merluza del Cabo abierta en libro · Bandeja · 650g · 15.93 €"
   ],
-  "gambas": [
-    "Gamba arrocera pequeña Hacendado congelada · Caja · 550g · 6 €"
+  "gambas": [],
+  "gambas (sin coincidencia)": [
+    "Langostino crudo Hacendado ultracongelado · Caja · 0 kg · 5.5 € · Congelados › Marisco › Marisco",
+    "Gamba pelada cruda tamaño mediano Hacendado ultracongelada · Paquete · 0 kg · 4.9 € · Congelados › Marisco › Marisco",
+    "Langostino crudo y pelado Hacendado ultracongelado · Bandeja · 0 kg · 3.95 € · Congelados › Marisco › Marisco",
+    "Gamba pelada cruda tamaño grande Hacendado ultracongelada · Paquete · 0 kg · 5.95 € · Congelados › Marisco › Marisco",
+    "Langostino crudo Hacendado ultracongelado · Caja · 0 kg · 5.5 € · Marisco y pescado › Marisco › Marisco",
+    "Gamba pelada cruda tamaño mediano Hacendado ultracongelada · Paquete · 0 kg · 4.9 € · Marisco y pescado › Marisco › Marisco",
+    "Gamba pelada cruda tamaño grande Hacendado ultracongelada · Paquete · 0 kg · 5.95 € · Marisco y pescado › Marisco › Marisco",
+    "Langostino crudo y pelado Hacendado ultracongelado · Bandeja · 0 kg · 3.95 € · Marisco y pescado › Marisco › Marisco"
   ],
   "guisantes": [
     "Guisante fino Hacendado ultracongelado · Paquete · 1000g · 1.55 €",
@@ -169,8 +177,8 @@
   ],
   "queso-crema": [
     "Queso untar suave de vaca Hacendado · Tarrina · 300g · 1.4 €",
-    "Queso untar con queso azul de vaca Hacendado · Tarrina · 200g · 1.9 €",
-    "Queso untar original Philadelphia · Tarrina · 270g · 2.9 €"
+    "Queso untar original Philadelphia · Tarrina · 270g · 1.95 €",
+    "Queso untar con queso azul de vaca Hacendado · Tarrina · 200g · 1.9 €"
   ],
   "yogur": [
     "Yogur natural Hacendado · Pack-6 · 750g · 1 €",
@@ -315,8 +323,8 @@
   ],
   "manzana": [
     "Manzanas Golden ·  · 1550g · 2.79 €",
-    "Manzanas rojas dulces ·  · 1610g · 2.9 €",
-    "Manzana Golden · Pieza · 200g · 0.4 €"
+    "Manzana Golden · Pieza · 200g · 0.4 €",
+    "Manzanas rojas acidulces ·  · 1610g · 3.38 €"
   ],
   "leche": [
     "Leche semidesnatada Hacendado · Brik · 1000ml · 0.83 €",
@@ -437,7 +445,6 @@
   ],
   "mozzarella": [
     "Mozzarella fresca de vaca Hacendado · Paquete · 250g · 0.9 €",
-    "Mozzarella fresca de vaca Hacendado en perlas · Tarrina · 300g · 1.9 €",
     "Mozzarella fresca di bufala campana Hacendado · Tarrina · 280g · 1.85 €"
   ],
   "nata": [
@@ -490,7 +497,7 @@
   ],
   "levadura": [],
   "levadura (sin coincidencia)": [
-    "Levadura fresca Levital · Paquete · 0.05 kg · 0.5 € · Panadería y pastelería › Harina y preparado repostería › Levadura y preparado repostería",
+    "Levadura fresca Levital · Paquete · 0.05 kg · 0.4 € · Panadería y pastelería › Harina y preparado repostería › Levadura y preparado repostería",
     "Levadura de panadería Hacendado · Paquete · 0.07 kg · 1.6 € · Panadería y pastelería › Harina y preparado repostería › Levadura y preparado repostería"
   ],
   "mermelada": [
