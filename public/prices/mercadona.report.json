@@ -2,7 +2,7 @@
   "tomate": [
     "Tomate pera · Pieza · 140g · 0.28 €",
     "Tomate canario · Pieza · 180g · 0.4 €",
-    "Tomate ensalada · Pieza · 260g · 0.7 €"
+    "Tomate ensalada · Pieza · 250g · 0.68 €"
   ],
   "tomate-cherry": [
     "Tomates cherry · Bandeja · 500g · 2.2 €",
@@ -13,7 +13,7 @@
     "Pimiento verde freír · Pieza · 100g · 0.25 €"
   ],
   "pimiento-rojo": [
-    "Pimiento rojo · Pieza · 240g · 0.7 €"
+    "Pimiento rojo · Pieza · 250g · 0.73 €"
   ],
   "pepino": [
     "Pepino · Pieza · 180g · 0.33 €",
@@ -33,14 +33,14 @@
     "Patatas rojas · Malla · 2000g · 3.8 €"
   ],
   "brocoli": [
-    "Brócoli · Pieza · 430g · 1.16 €"
+    "Brócoli · Pieza · 400g · 1.08 €"
   ],
   "espinacas": [
     "Espinacas cortadas y lavadas · Paquete · 300g · 1.3 €",
     "Espinacas baby lavadas · Paquete · 100g · 1.15 €"
   ],
   "calabacin": [
-    "Calabacín verde · Pieza · 340g · 0.65 €",
+    "Calabacín verde · Pieza · 330g · 0.63 €",
     "Calabacín blanco · Pieza · 370g · 0.81 €"
   ],
   "berenjena": [
@@ -70,7 +70,7 @@
   ],
   "aguacate": [
     "Aguacates ·  · 730g · 3.87 €",
-    "Aguacate · Pieza · 230g · 1.29 €"
+    "Aguacate · Pieza · 220g · 1.23 €"
   ],
   "calabaza": [
     "Media calabaza cacahuete · 1/2 Pieza · 680g · 2.04 €",
@@ -384,13 +384,13 @@
     "Judía verde redonda · Bandeja · 500g · 2.85 €"
   ],
   "coliflor": [
-    "Coliflor · Pieza · 1250g · 2.56 €"
+    "Coliflor · Pieza · 1240g · 2.54 €"
   ],
   "repollo": [
     "Repollo liso partido · 1/2 Pieza · 900g · 1.94 €"
   ],
   "boniato": [
-    "Batata · Pieza · 420g · 1.07 €",
+    "Batata · Pieza · 410g · 1.05 €",
     "Batatas para microondas · Paquete · 400g · 2.5 €"
   ],
   "albahaca": [
@@ -421,14 +421,14 @@
   ],
   "salchichas": [],
   "salchichas (sin coincidencia)": [
+    "Salchichas cocidas con leche Campofrío de pollo, pavo y cerdo · Paquete · 0.17 kg · 1.25 € · Charcutería y quesos › Bacón y salchichas › Salchichas",
     "Salchichas cocidas estilo Frankfurt Hacendado de pollo y cerdo sabor ahumado ·  · 0.704 kg · 1.8 € · Charcutería y quesos › Bacón y salchichas › Salchichas",
     "Salchichas cocidas Hacendado de pollo y pavo sabor ahumado ·  · 0.4 kg · 1.5 € · Charcutería y quesos › Bacón y salchichas › Salchichas",
     "Salchichas cocidas Schara de cerdo ahumadas · Pack-2 · 0.34 kg · 4.25 € · Charcutería y quesos › Bacón y salchichas › Salchichas",
     "Salchichas cocidas estilo Viena con queso Hacendado de pollo y cerdo sabor ahumado · Pack-2 · 0.4 kg · 1.7 € · Charcutería y quesos › Bacón y salchichas › Salchichas",
     "Salchichas cocidas hot dog bocadillo Oscar Mayer Classic de pollo y cerdo sabor ahumado · Paquete · 0.275 kg · 1.85 € · Charcutería y quesos › Bacón y salchichas › Salchichas",
     "Salchichas cocidas estilo Frankfurt con queso Hacendado de pollo y cerdo sabor ahumado ·  · 0.704 kg · 1.95 € · Charcutería y quesos › Bacón y salchichas › Salchichas",
-    "Salchichas cocidas bocata Hacendado de pollo y pavo sabor ahumado ·  · 0.4 kg · 2 € · Charcutería y quesos › Bacón y salchichas › Salchichas",
-    "Salchichas cocidas bocata gourmet Hacendado de cerdo sabor ahumado ·  · 0.4 kg · 2.45 € · Charcutería y quesos › Bacón y salchichas › Salchichas"
+    "Salchichas cocidas bocata Hacendado de pollo y pavo sabor ahumado ·  · 0.4 kg · 2 € · Charcutería y quesos › Bacón y salchichas › Salchichas"
   ],
   "alitas": [
     "Alas de pollo · Bandeja · 980g · 4.36 €"
@@ -445,6 +445,7 @@
   ],
   "mozzarella": [
     "Mozzarella fresca de vaca Hacendado · Paquete · 250g · 0.9 €",
+    "Mozzarella fresca de vaca Hacendado en perlas · Tarrina · 300g · 1.9 €",
     "Mozzarella fresca di bufala campana Hacendado · Tarrina · 280g · 1.85 €"
   ],
   "nata": [
