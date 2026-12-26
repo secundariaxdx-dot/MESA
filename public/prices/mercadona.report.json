@@ -1,8 +1,8 @@
 {
   "tomate": [
-    "Tomate pera · Pieza · 140g · 0.28 €",
+    "Tomate pera · Pieza · 150g · 0.3 €",
     "Tomate canario · Pieza · 180g · 0.4 €",
-    "Tomate ensalada · Pieza · 250g · 0.68 €"
+    "Tomate ensalada · Pieza · 260g · 0.7 €"
   ],
   "tomate-cherry": [
     "Tomates cherry · Bandeja · 500g · 2.2 €",
@@ -33,7 +33,7 @@
     "Patatas rojas · Malla · 2000g · 3.8 €"
   ],
   "brocoli": [
-    "Brócoli · Pieza · 400g · 1.08 €"
+    "Brócoli · Pieza · 390g · 1.05 €"
   ],
   "espinacas": [
     "Espinacas cortadas y lavadas · Paquete · 300g · 1.3 €",
@@ -41,10 +41,10 @@
   ],
   "calabacin": [
     "Calabacín verde · Pieza · 330g · 0.63 €",
-    "Calabacín blanco · Pieza · 390g · 0.86 €"
+    "Calabacín blanco · Pieza · 410g · 0.9 €"
   ],
   "berenjena": [
-    "Berenjena · Pieza · 390g · 0.86 €"
+    "Berenjena · Pieza · 380g · 0.84 €"
   ],
   "zanahoria": [
     "Zanahorias · Paquete · 1000g · 1.2 €",
@@ -384,13 +384,13 @@
     "Judía verde redonda · Bandeja · 500g · 2.85 €"
   ],
   "coliflor": [
-    "Coliflor · Pieza · 1260g · 2.58 €"
+    "Coliflor · Pieza · 1290g · 2.64 €"
   ],
   "repollo": [
     "Repollo liso partido · 1/2 Pieza · 900g · 1.94 €"
   ],
   "boniato": [
-    "Batata · Pieza · 380g · 0.97 €",
+    "Batata · Pieza · 360g · 0.92 €",
     "Batatas para microondas · Paquete · 400g · 2.5 €"
   ],
   "albahaca": [
