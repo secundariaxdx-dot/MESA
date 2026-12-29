@@ -2,7 +2,7 @@
   "tomate": [
     "Tomate pera · Pieza · 150g · 0.3 €",
     "Tomate canario · Pieza · 180g · 0.4 €",
-    "Tomate ensalada · Pieza · 250g · 0.68 €"
+    "Tomate ensalada · Pieza · 220g · 0.59 €"
   ],
   "tomate-cherry": [
     "Tomates cherry · Bandeja · 500g · 2.2 €",
@@ -33,7 +33,7 @@
     "Patatas rojas · Malla · 2000g · 3.8 €"
   ],
   "brocoli": [
-    "Brócoli · Pieza · 380g · 1.03 €"
+    "Brócoli · Pieza · 400g · 1.08 €"
   ],
   "espinacas": [
     "Espinacas cortadas y lavadas · Paquete · 300g · 1.3 €",
@@ -41,10 +41,10 @@
   ],
   "calabacin": [
     "Calabacín verde · Pieza · 330g · 0.63 €",
-    "Calabacín blanco · Pieza · 410g · 0.9 €"
+    "Calabacín blanco · Pieza · 390g · 0.86 €"
   ],
   "berenjena": [
-    "Berenjena · Pieza · 370g · 0.81 €"
+    "Berenjena · Pieza · 380g · 0.84 €"
   ],
   "zanahoria": [
     "Zanahorias · Paquete · 1000g · 1.2 €",
@@ -57,7 +57,7 @@
   ],
   "limon": [
     "Limones · Malla · 1000g · 1.9 €",
-    "Limón · Pieza · 210g · 0.48 €"
+    "Limón · Pieza · 220g · 0.51 €"
   ],
   "perejil": [
     "Perejil troceado lavado · Paquete · 40g · 0.95 €",
@@ -70,7 +70,7 @@
   ],
   "aguacate": [
     "Aguacates ·  · 730g · 3.87 €",
-    "Aguacate · Pieza · 230g · 1.29 €"
+    "Aguacate · Pieza · 270g · 1.51 €"
   ],
   "calabaza": [
     "Media calabaza cacahuete · 1/2 Pieza · 680g · 2.04 €",
@@ -141,8 +141,7 @@
     "Bacalao ahumado Hacendado en aceite de girasol · Bandeja · 110g · 4.3 €"
   ],
   "merluza": [
-    "Rodajas de merluza del Cabo descongelada · Bandeja · 260g · 4.67 €",
-    "Merluza del Cabo abierta en libro · Bandeja · 650g · 15.93 €"
+    "Rodajas de merluza del Cabo descongelada · Bandeja · 260g · 4.67 €"
   ],
   "gambas": [],
   "gambas (sin coincidencia)": [
@@ -281,7 +280,7 @@
   ],
   "harina": [
     "Harina de trigo grande Hacendado · Paquete · 5000g · 2.95 €",
-    "Harina de trigo Hacendado · Paquete · 1000g · 0.72 €"
+    "Harina de trigo Hacendado · Paquete · 1000g · 0.75 €"
   ],
   "azucar": [
     "Azúcar blanco Hacendado · Paquete · 1000g · 0.85 €"
@@ -296,7 +295,7 @@
     "Curry Hacendado · Bote · 57g · 1.1 €"
   ],
   "laurel": [
-    "Hoja de laurel Hacendado · Paquete · 12g · 0.85 €"
+    "Hoja de laurel Hacendado · Paquete · 12g · 0.9 €"
   ],
   "oregano": [
     "Orégano Hacendado · Bote · 25g · 1 €"
@@ -323,7 +322,7 @@
   ],
   "manzana": [
     "Manzanas Golden ·  · 1550g · 2.79 €",
-    "Manzana Golden · Pieza · 190g · 0.38 €",
+    "Manzana Golden · Pieza · 180g · 0.36 €",
     "Manzanas rojas acidulces ·  · 1610g · 3.38 €"
   ],
   "leche": [
@@ -384,13 +383,13 @@
     "Judía verde redonda · Bandeja · 500g · 2.85 €"
   ],
   "coliflor": [
-    "Coliflor · Pieza · 1230g · 2.52 €"
+    "Coliflor · Pieza · 1220g · 2.5 €"
   ],
   "repollo": [
     "Repollo liso partido · 1/2 Pieza · 900g · 1.94 €"
   ],
   "boniato": [
-    "Batata · Pieza · 340g · 0.87 €",
+    "Batata · Pieza · 290g · 0.74 €",
     "Batatas para microondas · Paquete · 400g · 2.5 €"
   ],
   "albahaca": [
@@ -405,7 +404,7 @@
   "naranja": [
     "Naranjas · Malla · 5000g · 4.25 €",
     "Naranjas · Malla · 3000g · 4.2 €",
-    "Naranja de mesa · Pieza · 320g · 0.62 €"
+    "Naranja de mesa · Pieza · 310g · 0.6 €"
   ],
   "pavo": [
     "Filetes pechuga de pavo · Bandeja · 580g · 5.07 €",
@@ -440,7 +439,7 @@
     "Mejillón vivo · Bandeja · 1000g · 2.95 €"
   ],
   "caldo-pescado": [
-    "Caldo de pescado Hacendado · Brik · 1000ml · 0.95 €",
+    "Caldo de pescado con bogavante Gourmet Gallina blanca · Brik · 1000ml · 1.95 €",
     "Fumet caldo de pescado Hacendado · Botella · 950ml · 2.9 €"
   ],
   "mozzarella": [
